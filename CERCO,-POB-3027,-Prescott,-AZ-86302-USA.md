@@ -22,7 +22,7 @@ So I would say that I have been blessed with all those mentioned before giving m
 One of my contacts in my network mentioned she was blogging. Arizona is a great place to offroad. So I started a off the pavement blog of some of my experiences. http://scampco.blogspot.com/
 I have since done some other blogs, one being on Merchant Circle.
 Google started Sites and Blogspot which I use, I am a Google devotee. They seem to come out with things at the time I could use them.
-Webshots has grown to 47 albums, 190k+ views, 752 downloads, 680 pictures. It is miniscule in comparison to the most views, downloads, but I am happy with my results and rankings in categories.
+Webshots has grew to 47 albums, 190k+ views, 752 downloads, 680 pictures. It was miniscule in comparison to the most views, downloads, but I am happy with my results and rankings in categories.
 Picasa was at 39 Albums, 398 pictures.
 Something that has occurred that I find distracting is some pictures were taken off, deleted, in ignorance or evil intent. I wonder why someone would do that in as much as they were free for downloading. Such is the online mentality I guess.
 I wrote several short stories on scribd. 
