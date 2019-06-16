@@ -24,9 +24,8 @@ I have since done some other blogs, one being on Merchant Circle.
 Google started Sites and Blogspot which I use, I am a Google devotee. They seem to come out with things at the time I could use them.
 Webshots has grew to 47 albums, 190k+ views, 752 downloads, 680 pictures. It was miniscule in comparison to the most views, downloads, but I am happy with my results and rankings in categories.
 Picasa was at 39 Albums, 398 pictures.
-Something that has occurred that I find distracting is some pictures were taken off, deleted, in ignorance or evil intent. I wonder why someone would do that in as much as they were free for downloading. Such is the online mentality I guess.
-I wrote several short stories on scribd. 
-Hey, I was just having fun. They each have over 200 reads. One is http://sites.google.com/site/cercosite/ the other was from http://scampco.blogspot.com/ I also wrote an additional one on cercosite. I don’t think I am a prolific writer, but I enjoy telling stories. 
+Something that has occurred that I find distracting is some pictures were taken off, deleted, in ignorance or evil intent. I wonder why someone would do that in as much as they were free for downloading. Such is the online mentality I guess. I wrote several short stories on scribd. 
+Hey, I was just having fun. They each have over 200 reads. I also wrote an additional one on cercosite. I don’t think I am a prolific writer, but I enjoy telling stories. 
 It has been a fun adventure so far.
 Most pictures from G+, blogs, posts:
 https://get.google.com/albumarchive/102563352767934433624
